@@ -11,9 +11,10 @@ tags = ["Python", "Machine learning", "Basketball"]
   [[projects.links]]
   label = "Code"
   url = "https://github.com/mkearney/hoop2vec"
-  [[projects.links]]
-  label = "Introduction"
-  url = "/post/2026-11-26-introducing-hoop2vec/"
+  # The intro post is a draft until January. Uncomment this when it's published.
+  # [[projects.links]]
+  # label = "Introduction"
+  # url = "/post/2027-01-26-introducing-hoop2vec/"
 
 [[projects]]
 name = "pix"

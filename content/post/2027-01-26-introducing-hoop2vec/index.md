@@ -1,7 +1,8 @@
 ---
 title: "Introducing hoop2vec"
 author: kearneymw
-date: 2026-11-26
+date: 2027-01-26
+draft: true
 categories:
   - sports
 tags:

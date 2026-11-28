@@ -1,7 +1,8 @@
 ---
 title: "hoop2vec teams: clicking on Kansas"
 author: kearneymw
-date: 2026-11-28
+date: 2027-01-28
+draft: true
 categories:
   - sports
 tags:

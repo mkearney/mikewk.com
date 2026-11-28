@@ -1,7 +1,8 @@
 ---
 title: "hoop2vec forecasts: how the numbers get made"
 author: kearneymw
-date: 2026-11-30
+date: 2027-01-30
+draft: true
 categories:
   - sports
 tags:
