@@ -38,7 +38,7 @@ The `git remote add` line connects your folder to the repo on GitHub, and `git p
 
 ## Add a home page
 
-Inside `mysite`, make a folder called `docs`, and in it a file called `index.html`. When someone visits an address that ends in a folder, the server sends them that folder's `index.html`. So this file is your home page. Paste this into it and swap in your own name, blurb, and links:
+Inside `mysite`, make a folder called `docs`, and in it a file called `index.html`. When someone visits an address that ends in a folder, the server sends them that folder's `index.html`. So this file is your home page. Paste this into it and swap in your own name and links:
 
 ```html
 <!doctype html>
@@ -46,24 +46,22 @@ Inside `mysite`, make a folder called `docs`, and in it a file called `index.htm
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Name</title>
-<style>
-  body { font: 18px/1.6 system-ui, sans-serif; max-width: 36rem; margin: 12vh auto; padding: 0 1.5rem; color: #222; background: #fcfcfc; }
-  h1 { font-size: 2.75rem; line-height: 1.1; margin: 0 0 .5rem; }
-  h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: #888; margin-top: 2.5rem; }
-  a { color: #2563eb; text-underline-offset: 3px; }
-  @media (prefers-color-scheme: dark) { body { color: #e5e5e5; background: #111; } a { color: #60a5fa; } }
-</style>
-<h1>Your Name</h1>
-<p>I'm a data scientist in Kansas City. I build small tools with data and write about them now and then.</p>
-<h2>Projects</h2>
-<p><a href="https://github.com/you/one">Project one</a>: what it does, in one line.<br><a href="https://github.com/you/two">Project two</a>: what it does, in one line.</p>
-<h2>Contact</h2>
-<p><a href="mailto:you@example.com">Email</a> · <a href="https://github.com/you">GitHub</a> · <a href="https://www.linkedin.com/in/you">LinkedIn</a></p>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+<main style="max-width: 40rem; padding-top: 12vh">
+  <hgroup><h1>Your Name</h1><p>This is my website.</p></hgroup>
+  <article><h3><a href="https://github.com/you/one">Project one</a></h3>What it does, in one line.</article>
+  <article><h3><a href="https://github.com/you/two">Project two</a></h3>What it does, in one line.</article>
+  <p><a href="mailto:you@example.com">Email</a> · <a href="https://github.com/you">GitHub</a> · <a href="https://www.linkedin.com/in/you">LinkedIn</a></p>
+</main>
 ```
 
-That's the whole site. The `<style>` part does all the design work: a system font, a narrow centered column, small gray section labels, and darker colors for people whose computers are set to dark mode. It looks like this on a laptop, and it shrinks to fit on a phone.
+That's the whole site. The `<link>` line pulls in [Pico CSS](https://picocss.com), a free stylesheet hosted on a CDN called jsDelivr. A CDN is a network of servers that hands out common files, so you don't have to host them yourself. Pico is what's called a classless stylesheet. It styles plain HTML tags on its own, so you don't write any CSS.
 
-![A plain personal page with a large name at the top, a one-line bio, and short Projects and Contact sections](example.png "The example page, before you put your name on it.")
+Each `<article>` becomes a card, and the line under your name turns gray. Everything switches to dark colors for people whose computers are set to dark mode. The `style` bit on `<main>` keeps the column narrow and adds some room at the top. It looks like this on a laptop, and it shrinks to fit on a phone.
+
+![A personal page with a name at the top, two project cards, and contact links](example.png "The example page, before you put your name on it.")
+
+Pico comes in 20 colors. For green, change `pico.classless.min.css` in the link to `pico.classless.jade.min.css`. [Simple.css](https://simplecss.org) and [Water.css](https://watercss.kognise.dev) work the same way if you want a different look.
 
 Then send it to GitHub:
 

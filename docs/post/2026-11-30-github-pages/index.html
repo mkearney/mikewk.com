@@ -90,28 +90,24 @@ git push -u origin main
 </code></pre>
 <p>The <code>git remote add</code> line connects your folder to the repo on GitHub, and <code>git push</code> sends your files up to it. The first time you push, git may ask for a password. It wants a token here, not your GitHub password. The easiest way around that is to install <a href="https://cli.github.com">GitHub&rsquo;s command line tool</a> and run <code>gh auth login</code> once. It signs you in through your browser and takes care of it from then on.</p>
 <h2 id="add-a-home-page">Add a home page</h2>
-<p>Inside <code>mysite</code>, make a folder called <code>docs</code>, and in it a file called <code>index.html</code>. When someone visits an address that ends in a folder, the server sends them that folder&rsquo;s <code>index.html</code>. So this file is your home page. Paste this into it and swap in your own name, blurb, and links:</p>
+<p>Inside <code>mysite</code>, make a folder called <code>docs</code>, and in it a file called <code>index.html</code>. When someone visits an address that ends in a folder, the server sends them that folder&rsquo;s <code>index.html</code>. So this file is your home page. Paste this into it and swap in your own name and links:</p>
 <pre><code class="language-html">&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot;&gt;
 &lt;meta charset=&quot;utf-8&quot;&gt;
 &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
 &lt;title&gt;Your Name&lt;/title&gt;
-&lt;style&gt;
-  body { font: 18px/1.6 system-ui, sans-serif; max-width: 36rem; margin: 12vh auto; padding: 0 1.5rem; color: #222; background: #fcfcfc; }
-  h1 { font-size: 2.75rem; line-height: 1.1; margin: 0 0 .5rem; }
-  h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: #888; margin-top: 2.5rem; }
-  a { color: #2563eb; text-underline-offset: 3px; }
-  @media (prefers-color-scheme: dark) { body { color: #e5e5e5; background: #111; } a { color: #60a5fa; } }
-&lt;/style&gt;
-&lt;h1&gt;Your Name&lt;/h1&gt;
-&lt;p&gt;I'm a data scientist in Kansas City. I build small tools with data and write about them now and then.&lt;/p&gt;
-&lt;h2&gt;Projects&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/you/one&quot;&gt;Project one&lt;/a&gt;: what it does, in one line.&lt;br&gt;&lt;a href=&quot;https://github.com/you/two&quot;&gt;Project two&lt;/a&gt;: what it does, in one line.&lt;/p&gt;
-&lt;h2&gt;Contact&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;mailto:you@example.com&quot;&gt;Email&lt;/a&gt; · &lt;a href=&quot;https://github.com/you&quot;&gt;GitHub&lt;/a&gt; · &lt;a href=&quot;https://www.linkedin.com/in/you&quot;&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css&quot;&gt;
+&lt;main style=&quot;max-width: 40rem; padding-top: 12vh&quot;&gt;
+  &lt;hgroup&gt;&lt;h1&gt;Your Name&lt;/h1&gt;&lt;p&gt;This is my website.&lt;/p&gt;&lt;/hgroup&gt;
+  &lt;article&gt;&lt;h3&gt;&lt;a href=&quot;https://github.com/you/one&quot;&gt;Project one&lt;/a&gt;&lt;/h3&gt;What it does, in one line.&lt;/article&gt;
+  &lt;article&gt;&lt;h3&gt;&lt;a href=&quot;https://github.com/you/two&quot;&gt;Project two&lt;/a&gt;&lt;/h3&gt;What it does, in one line.&lt;/article&gt;
+  &lt;p&gt;&lt;a href=&quot;mailto:you@example.com&quot;&gt;Email&lt;/a&gt; · &lt;a href=&quot;https://github.com/you&quot;&gt;GitHub&lt;/a&gt; · &lt;a href=&quot;https://www.linkedin.com/in/you&quot;&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;
+&lt;/main&gt;
 </code></pre>
-<p>That&rsquo;s the whole site. The <code>&lt;style&gt;</code> part does all the design work: a system font, a narrow centered column, small gray section labels, and darker colors for people whose computers are set to dark mode. It looks like this on a laptop, and it shrinks to fit on a phone.</p>
-<figure><img src="/post/2026-11-30-github-pages/example_hu12736108176265381292.png" alt="A plain personal page with a large name at the top, a one-line bio, and short Projects and Contact sections" width="1400" height="810" loading="lazy" decoding="async"><figcaption>The example page, before you put your name on it.</figcaption></figure><p>Then send it to GitHub:</p>
+<p>That&rsquo;s the whole site. The <code>&lt;link&gt;</code> line pulls in <a href="https://picocss.com">Pico CSS</a>, a free stylesheet hosted on a CDN called jsDelivr. A CDN is a network of servers that hands out common files, so you don&rsquo;t have to host them yourself. Pico is what&rsquo;s called a classless stylesheet. It styles plain HTML tags on its own, so you don&rsquo;t write any CSS.</p>
+<p>Each <code>&lt;article&gt;</code> becomes a card, and the line under your name turns gray. Everything switches to dark colors for people whose computers are set to dark mode. The <code>style</code> bit on <code>&lt;main&gt;</code> keeps the column narrow and adds some room at the top. It looks like this on a laptop, and it shrinks to fit on a phone.</p>
+<figure><img src="/post/2026-11-30-github-pages/example_hu8449985583915356897.png" alt="A personal page with a name at the top, two project cards, and contact links" width="1400" height="818" loading="lazy" decoding="async"><figcaption>The example page, before you put your name on it.</figcaption></figure><p>Pico comes in 20 colors. For green, change <code>pico.classless.min.css</code> in the link to <code>pico.classless.jade.min.css</code>. <a href="https://simplecss.org">Simple.css</a> and <a href="https://watercss.kognise.dev">Water.css</a> work the same way if you want a different look.</p>
+<p>Then send it to GitHub:</p>
 <pre><code class="language-bash">git add docs
 git commit -m &quot;Add home page&quot;
 git push
