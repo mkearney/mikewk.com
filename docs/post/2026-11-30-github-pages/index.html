@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Host a website for free with GitHub Pages · Michael W. Kearney</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="kearneymw">
+<meta name="description" content="This site is hosted by GitHub, and it doesn’t cost anything. The pages are plain files in a folder called docs/ in one of my repos. A free GitHub feature called Pages serves that folder as a website. The only part I pay for is the domain name. You can set up the same thing in about 15 minutes. …">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="google-site-verification" content="XjRg6K6oRqzExBrXKJh8Z2BrPJsc9WCVNOEWvhN68oY">
+
+<link rel="canonical" href="https://mikewk.com/post/2026-11-30-github-pages/">
+<link rel="alternate" type="application/rss+xml" href="https://mikewk.com/index.xml" title="Michael W. Kearney">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Michael W. Kearney">
+<meta property="og:title" content="Host a website for free with GitHub Pages">
+<meta property="og:description" content="This site is hosted by GitHub, and it doesn’t cost anything. The pages are plain files in a folder called docs/ in one of my repos. A free GitHub feature called Pages serves that folder as a website. The only part I pay for is the domain name. You can set up the same thing in about 15 minutes. …">
+<meta property="og:url" content="https://mikewk.com/post/2026-11-30-github-pages/">
+<meta property="og:image" content="https://mikewk.com/img/avatar.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="/img/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" sizes="192x192" href="/img/touch-icon-android.png">
+<link rel="apple-touch-icon" href="/img/touch-icon-apple.png">
+
+
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+
+<link rel="stylesheet" href="/css/main.min.e7ab090e73f3d60ebd9cb06e19d21fe849c0c01df9b9a59cf80cfc47f5e54acd.css" integrity="sha256-56sJDnPz1g69nLBuGdIf6EnAwB35uaWc&#43;Az8R/XlSs0=">
+
+</head>
+<body class="kind-page page-2026-11-30-github-pages">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">mikewk.com</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/post/" aria-current="page">Writing</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="https://cv.mikewk.com">CV</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.22 4.22l1.77 1.77M18.01 18.01l1.77 1.77M1.5 12H4M20 12h2.5M4.22 19.78l1.77-1.77M18.01 5.99l1.77-1.77"/></svg>
+    </button>
+  </div>
+</header>
+
+  <main id="content">
+    
+
+<article class="wrap narrow">
+  <header class="page-head">
+    <p class="eyebrow"><a href="/post/">Writing</a></p>
+    <h1>Host a website for free with GitHub Pages</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-11-30">November 30, 2026</time>
+      <span aria-hidden="true">·</span> 7 min read
+    </p>
+    
+  </header>
+
+  <div class="prose">
+    <p>This site is hosted by GitHub, and it doesn&rsquo;t cost anything. The pages are plain files in a folder called <code>docs/</code> in one of my repos. A free GitHub feature called Pages serves that folder as a website. The only part I pay for is the domain name. You can set up the same thing in about 15 minutes. Adding your own domain takes another 20 or so, and most of that is waiting.</p>
+<h2 id="make-a-repo">Make a repo</h2>
+<p>First, sign in to <a href="https://github.com">GitHub</a>, or make an account if you don&rsquo;t have one (it&rsquo;s free). Then make a repo. A repo, short for repository, is a project folder that GitHub stores along with a history of every change to it.</p>
+<p>Click the plus sign in the top right corner, then New repository. Name it something like <code>mysite</code> and make sure it&rsquo;s set to Public. Free accounts can only use Pages with public repos, which is fine for a website. Leave the README option and everything else turned off, and click Create repository.</p>
+<p>Since the repo is empty, GitHub shows you a page of setup commands. You run them in a terminal on your computer, so you&rsquo;ll need <a href="https://git-scm.com/downloads">git</a> installed. The first two lines below make a folder and move into it. The rest is GitHub&rsquo;s block from the section labeled &ldquo;…or create a new repository on the command line.&rdquo; Copy it from that page so your username and repo name are already filled in.</p>
+<pre><code class="language-bash">mkdir mysite
+cd mysite
+echo &quot;# mysite&quot; &gt;&gt; README.md
+git init
+git add README.md
+git commit -m &quot;first commit&quot;
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/mysite.git
+git push -u origin main
+</code></pre>
+<p>The <code>git remote add</code> line connects your folder to the repo on GitHub, and <code>git push</code> sends your files up to it. The first time you push, git may ask for a password. It wants a token here, not your GitHub password. The easiest way around that is to install <a href="https://cli.github.com">GitHub&rsquo;s command line tool</a> and run <code>gh auth login</code> once. It signs you in through your browser and takes care of it from then on.</p>
+<h2 id="add-a-home-page">Add a home page</h2>
+<p>Inside <code>mysite</code>, make a folder called <code>docs</code>, and in it a file called <code>index.html</code>. When someone visits an address that ends in a folder, the server sends them that folder&rsquo;s <code>index.html</code>. So this file is your home page. Paste this into it and swap in your own name, blurb, and links:</p>
+<pre><code class="language-html">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Your Name&lt;/title&gt;
+&lt;style&gt;
+  body { font: 18px/1.6 system-ui, sans-serif; max-width: 36rem; margin: 12vh auto; padding: 0 1.5rem; color: #222; background: #fcfcfc; }
+  h1 { font-size: 2.75rem; line-height: 1.1; margin: 0 0 .5rem; }
+  h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .1em; color: #888; margin-top: 2.5rem; }
+  a { color: #2563eb; text-underline-offset: 3px; }
+  @media (prefers-color-scheme: dark) { body { color: #e5e5e5; background: #111; } a { color: #60a5fa; } }
+&lt;/style&gt;
+&lt;h1&gt;Your Name&lt;/h1&gt;
+&lt;p&gt;I'm a data scientist in Kansas City. I build small tools with data and write about them now and then.&lt;/p&gt;
+&lt;h2&gt;Projects&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/you/one&quot;&gt;Project one&lt;/a&gt;: what it does, in one line.&lt;br&gt;&lt;a href=&quot;https://github.com/you/two&quot;&gt;Project two&lt;/a&gt;: what it does, in one line.&lt;/p&gt;
+&lt;h2&gt;Contact&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;mailto:you@example.com&quot;&gt;Email&lt;/a&gt; · &lt;a href=&quot;https://github.com/you&quot;&gt;GitHub&lt;/a&gt; · &lt;a href=&quot;https://www.linkedin.com/in/you&quot;&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;
+</code></pre>
+<p>That&rsquo;s the whole site. The <code>&lt;style&gt;</code> part does all the design work: a system font, a narrow centered column, small gray section labels, and darker colors for people whose computers are set to dark mode. It looks like this on a laptop, and it shrinks to fit on a phone.</p>
+<figure><img src="/post/2026-11-30-github-pages/example_hu12736108176265381292.png" alt="A plain personal page with a large name at the top, a one-line bio, and short Projects and Contact sections" width="1400" height="810" loading="lazy" decoding="async"><figcaption>The example page, before you put your name on it.</figcaption></figure><p>Then send it to GitHub:</p>
+<pre><code class="language-bash">git add docs
+git commit -m &quot;Add home page&quot;
+git push
+</code></pre>
+<p><code>git add</code> tells git to include the new folder. <code>git commit</code> saves a snapshot of it with a short note, and <code>git push</code> sends that snapshot to GitHub.</p>
+<p>If you&rsquo;d rather not use a terminal at all, you can skip both blocks and do this on GitHub&rsquo;s website. Right after you create the repo, click the link to create a new file and name it <code>docs/index.html</code>. Typing the slash makes the folder. Paste in the HTML and click Commit changes. That works fine for one page. Once you&rsquo;re editing a bunch of files, the terminal is faster.</p>
+<h2 id="turn-on-pages">Turn on Pages</h2>
+<p>Back on GitHub, go to your repo and click Settings along the top, then Pages in the left sidebar. Under &ldquo;Build and deployment,&rdquo; set Source to &ldquo;Deploy from a branch.&rdquo; Under Branch, pick <code>main</code>, change the folder from <code>/ (root)</code> to <code>/docs</code>, and click Save.</p>
+<p>That&rsquo;s it. After a minute or so, the top of the Pages settings will say your site is live, with a link to <code>YOUR-USERNAME.github.io/mysite</code>. You can watch the deploy run in the repo&rsquo;s Actions tab if you&rsquo;re curious. From now on, every push that changes <code>docs/</code> updates the site the same way.</p>
+<p>If you name the repo <code>YOUR-USERNAME.github.io</code> instead, the site lives at that address with nothing after it. Each account gets one of those.</p>
+<p>The site can get as fancy as you want from here. Pages serves whatever is in <code>docs/</code>, so any pile of HTML, CSS, and JavaScript works. This site is built with Hugo, a program that turns a folder of Markdown files into web pages. I commit its output to <code>docs/</code>, and Pages does the rest.</p>
+<p>If you&rsquo;d rather not commit built files, set Source to &ldquo;GitHub Actions&rdquo; instead. Actions is GitHub&rsquo;s way of running scripts on its own servers when something happens in a repo. With that setting, GitHub runs your build every time you push and publishes the result. It has starter setups for Hugo, Jekyll, plain HTML, and a bunch of others.</p>
+<h2 id="use-your-own-domain">Use your own domain</h2>
+<p>A <code>github.io</code> address works, but your own domain is easier to remember and looks better on a resume. You can buy one from a registrar like Namecheap or Cloudflare. A <code>.com</code> runs about $10 to $20 a year, which is a dollar or two a month. Connecting it to your site takes three steps.</p>
+<p>The first step happens on GitHub. On the same Pages settings page, type your domain (like <code>yourname.com</code>) under Custom domain and click Save. GitHub adds a file called <code>CNAME</code> to your <code>docs</code> folder with your domain on one line. That file is how GitHub knows which site to show when someone visits your domain. GitHub commits it for you, so run <code>git pull</code> before your next push. Git will refuse the push until you do.</p>
+<p>The second step happens at your registrar, and it&rsquo;s all DNS records. DNS is the internet&rsquo;s address book. It tells browsers which server to ask for a given domain. You need five records. Four are A records, which point a domain at a numeric address. The fifth is a CNAME record, which points one name at another name.</p>
+<pre><code class="language-text">Type    Host   Value
+A       @      185.199.108.153
+A       @      185.199.109.153
+A       @      185.199.110.153
+A       @      185.199.111.153
+CNAME   www    YOUR-USERNAME.github.io
+</code></pre>
+<p>The <code>@</code> stands for the bare domain, <code>yourname.com</code>. The <code>www</code> record covers <code>www.yourname.com</code>. Its value is just your username plus <code>.github.io</code>, with no repo name on the end. With both in place, GitHub redirects one to the other, so either address works. GitHub&rsquo;s <a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site">custom domain docs</a> also list four AAAA records for IPv6, the newer and longer style of address. They&rsquo;re optional.</p>
+<p>On Namecheap, go to Domain List and click Manage next to your domain. Open the Advanced DNS tab. New domains come with two parking records: a CNAME for <code>www</code> that points to Namecheap&rsquo;s parking page, and a URL Redirect for <code>@</code>. Delete both. Then click Add New Record once for each line above, and leave TTL on Automatic.</p>
+<p>On Cloudflare, pick your domain and go to DNS, then Records. Click Add record for each line above. Cloudflare sets new records to Proxied, which shows as an orange cloud. Click the toggle so the cloud turns gray and says DNS only. GitHub needs your domain to point straight at its servers before it will verify it, and Cloudflare&rsquo;s proxy sits in between.</p>
+<p>The third step is waiting. GitHub checks your DNS records on its own, and that usually takes 5 to 20 minutes. Sometimes it takes an hour. The Pages settings will say &ldquo;DNS check in progress&rdquo; the whole time. That&rsquo;s normal, so don&rsquo;t start changing records. Once the check passes, GitHub gets a free certificate for your domain so it can use HTTPS. HTTPS is the encrypted kind of web connection, the one with the lock icon in the address bar. When the Enforce HTTPS box stops being grayed out, check it. And you&rsquo;re done.</p>
+
+  </div>
+
+  
+  <footer class="post-footer">
+    
+    <ul class="tag-list" aria-label="Tags">
+      <li><a href="/tags/github/">GitHub</a></li><li><a href="/tags/github-pages/">GitHub Pages</a></li><li><a href="/tags/html/">HTML</a></li>
+    </ul>
+    
+    <nav class="post-nav" aria-label="More posts">
+      
+      <a class="post-nav-next" href="/post/2026-11-15-pix/"><span>Older</span>pix: an AI agent that publishes one chart a day</a>
+    </nav>
+  </footer>
+  
+</article>
+
+  </main>
+  <footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2017–2026 Michael W. Kearney</p>
+    <ul class="footer-links">
+      <li><a href="mailto:mike.wayne.kearney@gmail.com">Email</a></li>
+      <li><a href="https://github.com/mkearney" rel="me noopener">GitHub</a></li>
+      <li><a href="https://scholar.google.com/citations?user=j3EZl3MAAAAJ" rel="me noopener">Google Scholar</a></li>
+      <li><a href="https://bsky.app/profile/mikewk.com" rel="me noopener">Bluesky</a></li>
+      <li><a href="https://twitter.com/kearneymw" rel="me noopener">Twitter</a></li>
+      <li><a href="https://www.facebook.com/mike.wayne.kearney" rel="me noopener">Facebook</a></li>
+      <li><a href="https://www.linkedin.com/in/mikewk" rel="me noopener">LinkedIn</a></li>
+      <li><a href="/index.xml">RSS</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="/highlight/highlight.pack.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+
+
+
+<script src="/js/site.min.0c7d8fa0384f0e614d15318d35344de7537e482138ae1baf216c82964b40bfc0.js" integrity="sha256-DH2PoDhPDmFNFTGNNTRN51N&#43;SCE4rhuvIWyClktAv8A=" defer></script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "26865612da0046b9b90db7caa4f89018"}'></script>
+
+
+</body>
+</html>
