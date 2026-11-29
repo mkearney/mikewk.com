@@ -5,7 +5,8 @@
   <title>Host a website for free with GitHub Pages · Michael W. Kearney</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="kearneymw">
-<meta name="description" content="This site is hosted by GitHub, and it doesn’t cost anything. A free GitHub feature called Pages serves it. The only part I pay for is the domain name. I turned the site into a template called mysite, so you can have your own copy running in about 20 minutes. You do the whole thing in a browser, with …">
+<meta name="description" content="This site is hosted for free by a GitHub feature called Pages. The only thing I pay for is the domain name. I turned the site into a template called mysite, so you can have your own copy running in about 20 minutes. You do the whole thing in a browser, with no software to install.
+">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#fbfaf7">
 <meta name="google-site-verification" content="XjRg6K6oRqzExBrXKJh8Z2BrPJsc9WCVNOEWvhN68oY">
@@ -16,7 +17,8 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Michael W. Kearney">
 <meta property="og:title" content="Host a website for free with GitHub Pages">
-<meta property="og:description" content="This site is hosted by GitHub, and it doesn’t cost anything. A free GitHub feature called Pages serves it. The only part I pay for is the domain name. I turned the site into a template called mysite, so you can have your own copy running in about 20 minutes. You do the whole thing in a browser, with …">
+<meta property="og:description" content="This site is hosted for free by a GitHub feature called Pages. The only thing I pay for is the domain name. I turned the site into a template called mysite, so you can have your own copy running in about 20 minutes. You do the whole thing in a browser, with no software to install.
+">
 <meta property="og:url" content="https://mikewk.com/post/2026-11-30-github-pages/">
 <meta property="og:image" content="https://mikewk.com/img/avatar.jpg">
 <meta name="twitter:card" content="summary">
@@ -67,31 +69,28 @@
     
     <p class="post-meta">
       <time datetime="2026-11-30">November 30, 2026</time>
-      <span aria-hidden="true">·</span> 8 min read
+      <span aria-hidden="true">·</span> 6 min read
     </p>
     
   </header>
 
   <div class="prose">
-    <p>This site is hosted by GitHub, and it doesn&rsquo;t cost anything. A free GitHub feature called Pages serves it. The only part I pay for is the domain name. I turned the site into a template called <a href="https://github.com/mkearney/mysite">mysite</a>, so you can have your own copy running in about 20 minutes. You do the whole thing in a browser, with no software to install.</p>
+    <p>This site is hosted for free by a GitHub feature called Pages. The only thing I pay for is the domain name. I turned the site into a template called <a href="https://github.com/mkearney/mysite">mysite</a>, so you can have your own copy running in about 20 minutes. You do the whole thing in a browser, with no software to install.</p>
 <h2 id="make-a-copy">Make a copy</h2>
-<p>First, sign in to <a href="https://github.com">GitHub</a>, or make an account if you don&rsquo;t have one (it&rsquo;s free). Then go to <a href="https://github.com/mkearney/mysite">github.com/mkearney/mysite</a>. That&rsquo;s a repo, short for repository: a project folder that GitHub stores with a history of every change. It&rsquo;s set up as a template, so you can make your own copy with one button.</p>
-<p>Click &ldquo;Use this template&rdquo; near the top right, then &ldquo;Create a new repository.&rdquo; Name it <code>YOUR-USERNAME.github.io</code>, using your actual GitHub username. The site will live at that exact address. Any other name works, but the site ends up at <code>YOUR-USERNAME.github.io/whatever-you-named-it</code>. Leave the repo set to Public, since free accounts can only use Pages with public repos, and click Create repository.</p>
+<p>Sign in to <a href="https://github.com">GitHub</a>, or make a free account. Then go to <a href="https://github.com/mkearney/mysite">github.com/mkearney/mysite</a>. That&rsquo;s a repo, short for repository: a project folder that GitHub stores with a history of every change.</p>
+<p>Click &ldquo;Use this template,&rdquo; then &ldquo;Create a new repository.&rdquo; Name it <code>YOUR-USERNAME.github.io</code>, with your actual username, and that becomes your site&rsquo;s address. Any other name works, but then the site lives at <code>YOUR-USERNAME.github.io/whatever-you-named-it</code>. Leave it Public, since free accounts only get Pages on public repos, and click Create repository.</p>
 <h2 id="turn-on-pages">Turn on Pages</h2>
-<p>As soon as your copy exists, GitHub starts building the site. The template comes with a small script that GitHub runs on its own servers every time you change something (GitHub calls this Actions). The script turns your text files into web pages and saves them to a branch called <code>gh-pages</code>. That&rsquo;s a separate part of the repo that holds only the finished site.</p>
-<p>You can watch the build in the repo&rsquo;s Actions tab. A yellow dot turns into a green check after about a minute. Once it does, click Settings along the top of the repo, then Pages in the left sidebar. Under &ldquo;Build and deployment,&rdquo; set Source to &ldquo;Deploy from a branch.&rdquo; Under Branch, pick <code>gh-pages</code>, leave the folder on <code>/ (root)</code>, and click Save.</p>
-<p>Give it another minute and the top of that page will say your site is live, with a link. It looks like this:</p>
+<p>The template comes with a script that GitHub runs on its own servers every time you change something (GitHub calls this Actions). It turns your text files into web pages and saves them to a branch called <code>gh-pages</code>. That&rsquo;s a separate part of the repo that holds only the finished site.</p>
+<p>The first build starts as soon as your copy exists. Watch it in the Actions tab, where a yellow dot turns into a green check after about a minute. Then click Settings, then Pages. Set Source to &ldquo;Deploy from a branch,&rdquo; pick <code>gh-pages</code> under Branch, and click Save. A minute later, the top of that page says your site is live.</p>
 <figure><img src="/post/2026-11-30-github-pages/template_hu4906925891077374275.png" alt="A personal home page full of placeholders in curly braces, like {your name} and {your role}" width="1400" height="887" loading="lazy" decoding="async"><figcaption>Your site, before you put your name on it.</figcaption></figure><h2 id="put-your-name-on-it">Put your name on it</h2>
-<p>Almost everything on the site comes from one file, <code>site.toml</code>. TOML is a plain text format for settings. Each line is a name, an equals sign, and a value in quotes, like <code>title = &quot;Jane Smith&quot;</code>. Lines that start with <code>#</code> are notes to you, and the site ignores them.</p>
-<p>Click <code>site.toml</code> in your repo, then the pencil icon to edit it. Replace every <code>{placeholder}</code>, braces included, with your own text. Links are the exception. Their placeholder is just a <code>#</code>, as in <code>url = &quot;#&quot;</code>, so swap in real addresses or those links won&rsquo;t go anywhere.</p>
-<p>Two lines need a little thought. The <code>brand</code> line is the text in the top left corner. Use your domain, or your name if you don&rsquo;t have one yet. The first <code>[[buttons]]</code> block is the green button, so point it at the one place you most want people to go. That might be your resume, or <code>mailto:you@example.com</code> for email.</p>
-<p>Projects are the <code>[[projects]]</code> blocks near the bottom, and each one becomes a card. Copy a block to add a project, or delete one to remove it.</p>
-<p>When you&rsquo;re done, click &ldquo;Commit changes,&rdquo; then click it again in the box that pops up. A commit is a saved snapshot of your files with a short note about what changed. Every commit kicks off a new build, and the site updates about a minute later.</p>
-<p>If a build fails, the Actions tab shows a red X instead of a green check, and GitHub emails you. The usual cause is a stray or missing quote mark in <code>site.toml</code>. Click into the failed run and the error tells you which line. Your old site stays up in the meantime.</p>
-<p>For your photo, open the <code>static/img</code> folder, click &ldquo;Add file,&rdquo; then &ldquo;Upload files.&rdquo; A square image works best, since the site crops it to a circle. Then change the <code>avatar</code> line in <code>site.toml</code> to match the file name, like <code>avatar = &quot;img/me.jpg&quot;</code>. Match it exactly, capital letters included, since <code>Me.JPG</code> and <code>me.jpg</code> count as different files.</p>
-<p>Your About page is <code>pages/about.md</code>. The <code>.md</code> means it&rsquo;s written in Markdown, a way of formatting plain text. A line starting with <code>#</code> becomes a heading, <code>*this*</code> becomes italics, and <code>[text](https://example.com)</code> becomes a link.</p>
+<p>Almost everything on the site comes from one file, <code>site.toml</code>. Each setting looks like <code>title = &quot;Jane Smith&quot;</code>, with the value in quotes. Lines that start with <code>#</code> are notes to you, and the site ignores them.</p>
+<p>Click <code>site.toml</code>, then the pencil icon to edit it. Replace every <code>{placeholder}</code>, braces included, with your own text. Links are the exception. Their placeholder is <code>url = &quot;#&quot;</code>, so swap in real addresses.</p>
+<p>Two settings need a little thought. The <code>brand</code> line is the text in the top left corner, so use your domain or just your name. The first link is the green button. Point it wherever you most want people to go, like your resume or <code>mailto:you@example.com</code>. Each <code>[[projects]]</code> block near the bottom becomes a card, so copy one to add a project or delete one to remove it.</p>
+<p>When you&rsquo;re done, click &ldquo;Commit changes,&rdquo; then click it again in the box that pops up. A commit is a saved snapshot of your files, and every one starts a new build. If the Actions tab shows a red X instead of a green check, the build failed. The usual cause is a stray quote mark, and the error message names the line. Your old site stays up until you fix it.</p>
+<p>For your photo, open <code>static/img</code> and click &ldquo;Add file,&rdquo; then &ldquo;Upload files.&rdquo; Pick a square image, since the site crops it to a circle. Then set <code>avatar = &quot;img/me.jpg&quot;</code> in <code>site.toml</code>, using your file&rsquo;s exact name. Capital letters count, so <code>Me.JPG</code> won&rsquo;t match <code>me.jpg</code>.</p>
+<p>Your About page is <code>pages/about.md</code>. The <code>.md</code> means it&rsquo;s in Markdown, a way of formatting plain text. A line starting with <code>#</code> is a heading, <code>*this*</code> is italics, and <code>[text](https://example.com)</code> is a link.</p>
 <h2 id="write-posts">Write posts</h2>
-<p>Posts live in the <code>posts/</code> folder, one Markdown file each. To write one, open the folder, click &ldquo;Add file,&rdquo; then &ldquo;Create new file.&rdquo; Name it with the date first, like <code>2027-01-15-first-post.md</code>, and start it with these lines:</p>
+<p>Posts go in the <code>posts/</code> folder, one Markdown file each. Open the folder and click &ldquo;Add file,&rdquo; then &ldquo;Create new file.&rdquo; Name it with the date first, like <code>2027-01-15-first-post.md</code>, and start it like this:</p>
 <pre><code class="language-text">---
 title: &quot;Your title&quot;
 date: 2027-01-15
@@ -99,16 +98,16 @@ date: 2027-01-15
 
 Your first paragraph goes here.
 </code></pre>
-<p>The part between the dashes is called front matter. It tells the site the post&rsquo;s title and date. Everything below it is the post. You can add <code>tags: [&quot;cooking&quot;, &quot;travel&quot;]</code> to the front matter to group posts by topic, or <code>draft: true</code> to keep a post off the site until it&rsquo;s ready.</p>
-<p>For images, upload them to <code>static/img</code> the same way you did your photo. Then put <code>![A short description](/img/photo.jpg)</code> in the post where you want the image to show up.</p>
-<p>The template comes with four placeholder posts. To get rid of them, open each one, click the &ldquo;&hellip;&rdquo; menu in the top right, and pick Delete file. Do this after you&rsquo;ve written a post of your own. GitHub drops a folder once it&rsquo;s empty, and then there&rsquo;s no <code>posts</code> folder to click into. If that already happened, type <code>posts/</code> in front of the file name and GitHub makes the folder again.</p>
+<p>The lines between the dashes, called front matter, set the title and date. Add <code>tags: [&quot;cooking&quot;, &quot;travel&quot;]</code> there to group posts by topic, or <code>draft: true</code> to keep a post hidden until it&rsquo;s ready.</p>
+<p>For images, upload them to <code>static/img</code> like your photo. Then put <code>![A short description](/img/photo.jpg)</code> where you want the image to show up.</p>
+<p>To delete the four placeholder posts, open each one and pick Delete file from the &ldquo;&hellip;&rdquo; menu at the top right. Write your own post first, though. GitHub removes a folder once it&rsquo;s empty, and then you&rsquo;d have to type <code>posts/</code> in front of your next file name to bring it back.</p>
 <h2 id="change-the-look">Change the look</h2>
-<p>Colors and fonts are set at the top of <code>static/css/main.css</code>. The green comes from six lines that start with <code>--accent</code>: three for light mode, then three more a little further down for dark mode. Each set has a main color, a darker one for hovering, and a pale one for backgrounds. Change all six. If you only change the main ones, the old green comes back whenever someone hovers over a button.</p>
+<p>Colors are set at the top of <code>static/css/main.css</code>. The green comes from the six lines that start with <code>--accent</code>, three for light mode and three for dark. Change all six, or the old green comes back when someone hovers over a button.</p>
 <h2 id="use-your-own-domain">Use your own domain</h2>
-<p>A <code>github.io</code> address works, but your own domain is easier to remember and looks better on a resume. You can buy one from a registrar like Namecheap or Cloudflare. A <code>.com</code> runs about $10 to $20 a year. Connecting it takes four steps.</p>
-<p>The first step is a file in your repo. In the <code>static/</code> folder, create a new file named <code>CNAME</code>, in capital letters with no extension. Put your domain in it on one line, like <code>yourname.com</code>, and commit it. The build rebuilds the <code>gh-pages</code> branch from scratch every time, so your domain has to live in your own files or it gets wiped.</p>
-<p>The second step happens in Settings, then Pages. Type your domain under Custom domain and click Save. That tells GitHub which site to show when someone visits your domain.</p>
-<p>The third step happens at your registrar, and it&rsquo;s all DNS records. DNS is the internet&rsquo;s address book. It tells browsers which server to ask for a given domain. You need these five records:</p>
+<p>Your own domain is easier to remember than a <code>github.io</code> address. A <code>.com</code> costs about $10 to $20 a year from a registrar like Namecheap or Cloudflare. Connecting it takes four steps.</p>
+<p>First, add a file to the <code>static/</code> folder named <code>CNAME</code>, in capitals with no extension. Put your domain on its only line, like <code>yourname.com</code>, and commit it. The build replaces the <code>gh-pages</code> branch every time, so your domain has to live in your own files or it gets wiped.</p>
+<p>Second, go to Settings, then Pages. Type your domain under Custom domain and click Save.</p>
+<p>Third, add DNS records at your registrar. DNS is the internet&rsquo;s address book. It tells browsers which server to ask for a given domain. You need these five records:</p>
 <pre><code class="language-text">Type    Host   Value
 A       @      185.199.108.153
 A       @      185.199.109.153
@@ -116,14 +115,14 @@ A       @      185.199.110.153
 A       @      185.199.111.153
 CNAME   www    YOUR-USERNAME.github.io
 </code></pre>
-<p>The <code>@</code> stands for the bare domain, <code>yourname.com</code>. The <code>www</code> record covers <code>www.yourname.com</code>. Its value is your username plus <code>.github.io</code>, with no repo name on the end. With both in place, GitHub redirects one to the other, so either address works.</p>
-<p>On Namecheap, go to Domain List and click Manage next to your domain. Open the Advanced DNS tab. New domains come with two parking records: a CNAME for <code>www</code> and a URL Redirect for <code>@</code>. Delete both. Then click Add New Record once for each line above, and leave TTL on Automatic.</p>
-<p>On Cloudflare, pick your domain and go to DNS, then Records. Click Add record for each line above. Cloudflare sets new records to Proxied, which shows as an orange cloud. Click the toggle so the cloud turns gray and says DNS only. GitHub needs your domain to point straight at its servers, and Cloudflare&rsquo;s proxy sits in between.</p>
-<p>The fourth step is waiting. GitHub checks your DNS records on its own, which usually takes 5 to 20 minutes and sometimes an hour. The Pages settings will say &ldquo;DNS check in progress&rdquo; the whole time. That&rsquo;s normal, so don&rsquo;t start changing records. Once the check passes, GitHub gets a free certificate so your site can use HTTPS, the encrypted kind of connection with the lock icon in the address bar. When the Enforce HTTPS box stops being grayed out, check it.</p>
+<p>The <code>@</code> means the bare domain, <code>yourname.com</code>, and <code>www</code> covers <code>www.yourname.com</code>. The <code>www</code> value is your username plus <code>.github.io</code>, with no repo name on the end. GitHub redirects one address to the other, so both work.</p>
+<p>In your Namecheap Domain List, click Manage next to your domain, then open Advanced DNS. New domains come with two parking records, a CNAME for <code>www</code> and a URL Redirect for <code>@</code>. Delete both, then click Add New Record for each line above.</p>
+<p>On Cloudflare, open your domain&rsquo;s DNS Records page and click Add record for each line. Cloudflare sets new records to Proxied, shown as an orange cloud. Click the cloud so it turns gray and says DNS only. GitHub needs your domain to point straight at its servers, with no proxy in between.</p>
+<p>Fourth, wait. GitHub checks your records on its own, usually within 20 minutes and sometimes an hour. Until then the Pages settings say &ldquo;DNS check in progress.&rdquo; That&rsquo;s normal, so leave your records alone. Once the check passes, GitHub gets a free certificate for HTTPS, the lock icon in the address bar. When the Enforce HTTPS box stops being grayed out, check it.</p>
 <h2 id="edit-on-your-own-computer">Edit on your own computer</h2>
-<p>Editing in the browser is fine for a few files. Once you&rsquo;re changing a bunch at a time, it&rsquo;s faster to clone the repo, edit on your computer, and push. Cloning downloads a copy that stays linked to GitHub, and pushing sends your changes back up. If you&rsquo;ve never done either, <a href="https://desktop.github.com">GitHub Desktop</a> is a free app that does both with buttons. On your repo&rsquo;s page, click the green Code button, then &ldquo;Open with GitHub Desktop.&rdquo;</p>
-<p>To preview while you work, run <code>python3 build.py --serve</code> in the repo folder and open <code>http://localhost:8000</code>. The site rebuilds every time you save, so you just refresh the page. It needs Python 3.12 or newer. The <code>python3</code> that comes with a Mac is older than that, and it fails with a confusing error about f-strings. Get a current one from <a href="https://www.python.org/downloads/">python.org</a>.</p>
-<p>Pushing runs the same build as before, and the site updates a minute later.</p>
+<p>Once you&rsquo;re changing a bunch of files at a time, it&rsquo;s faster to work on your own computer. <a href="https://desktop.github.com">GitHub Desktop</a> is a free app that downloads your repo and sends your changes back up. On your repo&rsquo;s page, click the green Code button, then &ldquo;Open with GitHub Desktop.&rdquo;</p>
+<p>To preview while you work, run <code>python3 build.py --serve</code> in the repo folder and open <code>http://localhost:8000</code>. It rebuilds each time you save, so you just refresh the page. It needs Python 3.12 or newer, and the one that comes with a Mac is too old. Get a current one from <a href="https://www.python.org/downloads/">python.org</a>.</p>
+<p>Anything you send back up gets built the same way, and the site updates a minute later.</p>
 
   </div>
 
