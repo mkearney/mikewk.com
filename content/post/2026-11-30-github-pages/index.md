@@ -34,15 +34,17 @@ Give it another minute and the top of that page will say your site is live, with
 
 Almost everything on the site comes from one file, `site.toml`. TOML is a plain text format for settings. Each line is a name, an equals sign, and a value in quotes, like `title = "Jane Smith"`. Lines that start with `#` are notes to you, and the site ignores them.
 
-Click `site.toml` in your repo, then the pencil icon to edit it. Replace every `{placeholder}`, braces included, with your own text.
+Click `site.toml` in your repo, then the pencil icon to edit it. Replace every `{placeholder}`, braces included, with your own text. Links are the exception. Their placeholder is just a `#`, as in `url = "#"`, so swap in real addresses or those links won't go anywhere.
 
 Two lines need a little thought. The `brand` line is the text in the top left corner. Use your domain, or your name if you don't have one yet. The first `[[buttons]]` block is the green button, so point it at the one place you most want people to go. That might be your resume, or `mailto:you@example.com` for email.
 
-When you're done, click "Commit changes." A commit is a saved snapshot of your files with a short note about what changed. Every commit kicks off a new build, and the site updates about a minute later.
-
 Projects are the `[[projects]]` blocks near the bottom, and each one becomes a card. Copy a block to add a project, or delete one to remove it.
 
-For your photo, open the `static/img` folder, click "Add file," then "Upload files." A square image works best, since the site crops it to a circle. Then change the `avatar` line in `site.toml` to match the file name, like `avatar = "img/me.jpg"`.
+When you're done, click "Commit changes," then click it again in the box that pops up. A commit is a saved snapshot of your files with a short note about what changed. Every commit kicks off a new build, and the site updates about a minute later.
+
+If a build fails, the Actions tab shows a red X instead of a green check, and GitHub emails you. The usual cause is a stray or missing quote mark in `site.toml`. Click into the failed run and the error tells you which line. Your old site stays up in the meantime.
+
+For your photo, open the `static/img` folder, click "Add file," then "Upload files." A square image works best, since the site crops it to a circle. Then change the `avatar` line in `site.toml` to match the file name, like `avatar = "img/me.jpg"`. Match it exactly, capital letters included, since `Me.JPG` and `me.jpg` count as different files.
 
 Your About page is `pages/about.md`. The `.md` means it's written in Markdown, a way of formatting plain text. A line starting with `#` becomes a heading, `*this*` becomes italics, and `[text](https://example.com)` becomes a link.
 
@@ -63,11 +65,11 @@ The part between the dashes is called front matter. It tells the site the post's
 
 For images, upload them to `static/img` the same way you did your photo. Then put `![A short description](/img/photo.jpg)` in the post where you want the image to show up.
 
-The template comes with four placeholder posts. To get rid of them, open each one, click the "..." menu in the top right, and pick Delete file.
+The template comes with four placeholder posts. To get rid of them, open each one, click the "..." menu in the top right, and pick Delete file. Do this after you've written a post of your own. GitHub drops a folder once it's empty, and then there's no `posts` folder to click into. If that already happened, type `posts/` in front of the file name and GitHub makes the folder again.
 
 ## Change the look
 
-Colors and fonts are set at the top of `static/css/main.css`. The green comes from two `--accent` lines, one for light mode and one for dark mode, so change their color codes to use a different color.
+Colors and fonts are set at the top of `static/css/main.css`. The green comes from six lines that start with `--accent`: three for light mode, then three more a little further down for dark mode. Each set has a main color, a darker one for hovering, and a pale one for backgrounds. Change all six. If you only change the main ones, the old green comes back whenever someone hovers over a button.
 
 ## Use your own domain
 
@@ -98,6 +100,8 @@ The fourth step is waiting. GitHub checks your DNS records on its own, which usu
 
 ## Edit on your own computer
 
-Editing in the browser is fine for a few files. Once you're changing a bunch at a time, it's faster to clone the repo, edit on your computer, and push. Cloning downloads a copy that stays linked to GitHub, and pushing sends your changes back up. To preview while you work, run `python3 build.py --serve` in the repo folder and open `http://localhost:8000`. It needs Python 3.12 or newer and rebuilds every time you save. The [README](https://github.com/mkearney/mysite#readme) has the details.
+Editing in the browser is fine for a few files. Once you're changing a bunch at a time, it's faster to clone the repo, edit on your computer, and push. Cloning downloads a copy that stays linked to GitHub, and pushing sends your changes back up. If you've never done either, [GitHub Desktop](https://desktop.github.com) is a free app that does both with buttons. On your repo's page, click the green Code button, then "Open with GitHub Desktop."
+
+To preview while you work, run `python3 build.py --serve` in the repo folder and open `http://localhost:8000`. The site rebuilds every time you save, so you just refresh the page. It needs Python 3.12 or newer. The `python3` that comes with a Mac is older than that, and it fails with a confusing error about f-strings. Get a current one from [python.org](https://www.python.org/downloads/).
 
 Pushing runs the same build as before, and the site updates a minute later.
