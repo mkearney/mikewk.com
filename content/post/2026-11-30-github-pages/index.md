@@ -8,6 +8,8 @@ tags:
   - GitHub
   - GitHub Pages
   - Markdown
+cover: share.png
+coverAlt: "A browser window at your-username.github.io showing a personal home page with placeholders like {your name} and {your role}"
 build:
   publishResources: false
 ---
