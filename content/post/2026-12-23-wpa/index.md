@@ -23,7 +23,7 @@ That chance to win is called win probability, and almost every play changes it. 
 
 ![Line chart of the Knicks' chance to win Game 4 of the 2026 NBA Finals. It starts at 50 percent, sinks to the low single digits in the second and third quarters, swings up and down in the last two minutes, and jumps from 9 to 92 percent on OG Anunoby's tip-in.](win-probability.png "The low point was 1.5 percent, when the Knicks were down 29 in the third quarter.")
 
-Timing is what sets it apart from most stats. Anunoby also dunked in the third quarter, with the Knicks down 27. That moved their chance to win by less than a tenth of a percentage point. The box score counts both baskets as two points.
+Timing is what sets it apart from most stats. Big moments in close games count the most, good plays and mistakes alike. Anunoby also dunked in the third quarter, with the Knicks down 27. That moved their chance to win by less than a tenth of a percentage point. The box score counts both baskets as two points.
 
 The basic idea isn't mine. Two brothers, Eldon and Harlan Mills, used it in [a 1970 book](https://sabr.org/journal/article/player-win-averages-1946-2015) to score every at-bat of the previous baseball season. People have since done it for [football](https://www.advancedfootballanalytics.com/2010/01/win-probability-added-wpa-explained.html), for [basketball plays](https://www.inpredictable.com/2014/01/nba-player-win-probability-added.html), and for [basketball lineups](https://arxiv.org/abs/1604.03186). The NBA has [its own version](https://www.nba.com/news/leverage-stat-explainer), too.
 
@@ -51,14 +51,16 @@ The NFL version follows the same plan with [different shares](https://github.com
 
 ## What the number means
 
-Zero is an average player. (In the NFL, it's an average player at the same position.) A season total of +1.00 is 100 percentage points of win probability. That's on top of what an average player would've added in the same minutes.
+Zero is an average player. (In the NFL, it's an average player at the same position.) A season total of +1.00 is 100 percentage points of win probability, or one win more than an average player would've added in the same minutes.
 
-Adding win probability isn't quite the same as adding wins. DeMar DeRozan hit a jumper in Portland last December that put the Kings up by one with four seconds left in overtime. Their chance to win went from about 40 percent to 79 percent. Then Deni Avdija made two free throws for the Blazers, and the Kings lost 134 to 133. DeRozan added more than 60 percentage points that night, and the Kings didn't add a win.
+It works out to a win because of how games add up. Both teams start at 50 percent, and one of them finishes at 100. So a win moves a team up 50 percentage points, and a loss moves it down 50. Turning one loss into a win is worth 100. Add up a whole season, and you get a team's wins above .500. The Thunder went 64-18 last season, which is 23 wins better than 41-41. Their players' totals add up to about 16 of those 23, because the regression holds back credit it can't pin on anyone.
 
-Season totals are easier to read per game. Shai Gilgeous-Alexander led the NBA last season at about +13, playoffs included. He played 83 games, so that's 15 or 16 percentage points a game. It's like starting an even game with a 65 percent chance to win instead of 50. Anunoby was at about 3 a game in the regular season and 14 in the playoffs.
+A player can still add a lot in a loss. DeMar DeRozan hit a jumper in Portland last December that put the Kings up by one with four seconds left in overtime. Their chance to win went from about 40 percent to 79 percent. Then Deni Avdija made two free throws for the Blazers, and the Kings lost 134 to 133. DeRozan added more than 60 percentage points that night. The Kings as a team still finished at minus 50.
+
+It also helps to look at totals per game. Shai Gilgeous-Alexander led the NBA last season at about +13, or 13 wins more than an average player, playoffs included. He played 83 games, so that's about 15 percentage points a game. It's like starting an even game with a 65 percent chance to win instead of 50. Anunoby was at about 3 a game in the regular season and 14 in the playoffs.
 
 WPA captures what happened and how much it mattered. It's not as good at saying what comes next, because the timing of a play says little about how good the player is. Anunoby's regular season the year before came out about a percentage point a game below average.
 
 It doesn't know the stakes, either. The same tip on a Tuesday in January would've counted exactly as much.
 
-You can find WPA on [hoop2vec](https://hoop2vec.net/), my basketball ratings site, for the NBA, the WNBA, and men's and women's college. It's on [hike2vec](https://hike2vec.com/) for the NFL. The NBA numbers go back to 2007-08. The best season so far, playoffs included, is LeBron James in 2008-09 at about +17.
+You can find WPA on [hoop2vec](https://hoop2vec.net/), my basketball ratings site, for the NBA, the WNBA, and men's and women's college. It's on [hike2vec](https://hike2vec.com/) for the NFL. The NBA numbers go back to 2007-08. The best season so far, playoffs included, is LeBron James in 2008-09 at about +17. NFL totals run smaller because the season is shorter. The best there since 2013 is Patrick Mahomes in 2022, at about +3 in 20 games.
