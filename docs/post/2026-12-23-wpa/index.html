@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>WPA: how much players change their team’s chance to win · Michael W. Kearney</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="kearneymw">
+<meta name="description" content="The Knicks were down by one with about four seconds left in Game 4 of last June’s NBA Finals. Jalen Brunson’s long three bounced off the front of the rim. OG Anunoby reached up with his right hand and tipped it in, and the Knicks beat the Spurs 107 to 106.
+">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="google-site-verification" content="XjRg6K6oRqzExBrXKJh8Z2BrPJsc9WCVNOEWvhN68oY">
+
+<link rel="canonical" href="https://mikewk.com/post/2026-12-23-wpa/">
+<link rel="alternate" type="application/rss+xml" href="https://mikewk.com/index.xml" title="Michael W. Kearney">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Michael W. Kearney">
+<meta property="og:title" content="WPA: how much players change their team’s chance to win">
+<meta property="og:description" content="The Knicks were down by one with about four seconds left in Game 4 of last June’s NBA Finals. Jalen Brunson’s long three bounced off the front of the rim. OG Anunoby reached up with his right hand and tipped it in, and the Knicks beat the Spurs 107 to 106.
+">
+<meta property="og:url" content="https://mikewk.com/post/2026-12-23-wpa/">
+<meta property="og:image" content="https://mikewk.com/post/2026-12-23-wpa/win-probability.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Line chart of the Knicks&#39; chance to win Game 4 of the 2026 NBA Finals. It sinks to the low single digits, then jumps from 9 to 92 percent on OG Anunoby&#39;s tip-in.">
+<meta name="twitter:image:alt" content="Line chart of the Knicks&#39; chance to win Game 4 of the 2026 NBA Finals. It sinks to the low single digits, then jumps from 9 to 92 percent on OG Anunoby&#39;s tip-in.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/img/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" sizes="192x192" href="/img/touch-icon-android.png">
+<link rel="apple-touch-icon" href="/img/touch-icon-apple.png">
+
+
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+
+<link rel="stylesheet" href="/css/main.min.e7ab090e73f3d60ebd9cb06e19d21fe849c0c01df9b9a59cf80cfc47f5e54acd.css" integrity="sha256-56sJDnPz1g69nLBuGdIf6EnAwB35uaWc&#43;Az8R/XlSs0=">
+
+</head>
+<body class="kind-page page-2026-12-23-wpa">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">mikewk.com</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/post/" aria-current="page">Writing</a></li>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="https://cv.mikewk.com">CV</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.22 4.22l1.77 1.77M18.01 18.01l1.77 1.77M1.5 12H4M20 12h2.5M4.22 19.78l1.77-1.77M18.01 5.99l1.77-1.77"/></svg>
+    </button>
+  </div>
+</header>
+
+  <main id="content">
+    
+
+<article class="wrap narrow">
+  <header class="page-head">
+    <p class="eyebrow"><a href="/post/">Writing</a></p>
+    <h1>WPA: how much players change their team’s chance to win</h1>
+    
+    <p class="post-meta">
+      <time datetime="2026-12-23">December 23, 2026</time>
+      <span aria-hidden="true">·</span> 6 min read
+    </p>
+    
+  </header>
+
+  <div class="prose">
+    <p>The Knicks were down by one with about four seconds left in Game 4 of last June&rsquo;s NBA Finals. Jalen Brunson&rsquo;s long three bounced off the front of the rim. OG Anunoby reached up with his right hand and tipped it in, and the Knicks beat the Spurs 107 to 106.</p>
+<p>The box score gave Anunoby two points and a rebound. I have a model that gives each team&rsquo;s chance to win after every play, based on the score, the clock, and who has the ball. Just before the tip, it had the Knicks at 9 percent. Just after, it had them at 92 percent. That&rsquo;s a gain of 83 percentage points.</p>
+<p>That chance to win is called win probability, and almost every play changes it. Win probability added, or WPA, works out how much of each change belongs to each player. Then it adds those pieces up over a season.</p>
+<figure><img src="/post/2026-12-23-wpa/win-probability_hu18368682590262829973.png" alt="Line chart of the Knicks&rsquo; chance to win Game 4 of the 2026 NBA Finals. It starts at 50 percent, sinks to the low single digits in the second and third quarters, swings up and down in the last two minutes, and jumps from 9 to 92 percent on OG Anunoby&rsquo;s tip-in." width="1400" height="735" loading="lazy" decoding="async"><figcaption>The low point was 1.5 percent, when the Knicks were down 29 in the third quarter.</figcaption></figure><p>Timing is what sets it apart from most stats. Big moments in close games count the most, good plays and mistakes alike. Anunoby also dunked in the third quarter, with the Knicks down 27. That moved their chance to win by less than a tenth of a percentage point. The box score counts both baskets as two points.</p>
+<p>The basic idea isn&rsquo;t mine. Two brothers, Eldon and Harlan Mills, used it in <a href="https://sabr.org/journal/article/player-win-averages-1946-2015">a 1970 book</a> to score every at-bat of the previous baseball season. People have since done it for <a href="https://www.advancedfootballanalytics.com/2010/01/win-probability-added-wpa-explained.html">football</a>, for <a href="https://www.inpredictable.com/2014/01/nba-player-win-probability-added.html">basketball plays</a>, and for <a href="https://arxiv.org/abs/1604.03186">basketball lineups</a>. The NBA has <a href="https://www.nba.com/news/leverage-stat-explainer">its own version</a>, too.</p>
+<p>As far as I know, though, I invented this version. It combines the plays a player makes with what happens the rest of the time they&rsquo;re on the floor. Then it takes their teammates out of it.</p>
+<h2 id="how-its-calculated">How it&rsquo;s calculated</h2>
+<p>It starts with the win probability model. For the NBA, it learned from 15 seasons of games how often teams win from a given spot. From there, WPA takes four steps.</p>
+<p>The first is an even start. Every game is scored as if the two teams were 50-50 at tip-off. Otherwise, players on great teams would get shortchanged. A team that starts the night at 90 percent can only go up 10 from there, and it can fall 90.</p>
+<p>The second is credit for plays. The players named on a play get a set share of the change. Steals, blocks, and free throws count in full. Most other plays, like an unassisted basket or a turnover, count half. On an assisted basket, the shooter and the passer get a third each. I picked those shares by <a href="https://github.com/mkearney/hoop2vec/blob/main/research/wpa.md">testing</a> how well different sets predicted games I&rsquo;d held back.</p>
+<p>So Anunoby got half of those 83 percentage points for the tip, or about 41. Nine seconds earlier he&rsquo;d blocked a De&rsquo;Aaron Fox layup, and that was worth another 15.</p>
+<p>The third is opponents. It&rsquo;s easier to score on a bad team, so the credit gets adjusted for who each player faced. That barely matters in the NBA. It matters a lot in college, where schedules are all over the place.</p>
+<p>The fourth is everything without a name on it. A good screen never makes the box score, and neither does a drive that pulls in two defenders. They change the chance to win anyway.</p>
+<p>So WPA looks at every stretch where the same ten players were on the floor and how much the win probability changed. Then it runs a regression, which is a way to untangle things that happen at the same time. Each player starts with the credit from their own plays. The regression moves them up or down from there, based on what their lineups did and who else was out there.</p>
+<p>That last step keeps players from getting credit for good teammates. Say you just split every change evenly among the five players on the floor. That would put Julian Champagnie of the Spurs third in the NBA last season. He played 59 percent of his minutes next to Victor Wembanyama, who&rsquo;d be second. After all four steps, Champagnie falls out of the top 40.</p>
+<p>The NFL version follows the same plan with <a href="https://github.com/mkearney/hike2vec/blob/main/research/wpa.md">different shares</a>. On a pass, the quarterback gets half and the receiver gets a quarter. What&rsquo;s left goes to the offensive line, split by how many snaps each lineman played. It&rsquo;s a lot harder to separate teammates in football, though. A starting line plays nearly every snap together.</p>
+<h2 id="what-the-number-means">What the number means</h2>
+<p>Zero is an average player. (In the NFL, it&rsquo;s an average player at the same position.) A season total of +1.00 is 100 percentage points of win probability, or one win more than an average player would&rsquo;ve added in the same minutes.</p>
+<p>It works out to a win because of how games add up. Both teams start at 50 percent, and one of them finishes at 100. So a win moves a team up 50 percentage points, and a loss moves it down 50. Turning one loss into a win is worth 100. Add up a whole season, and you get a team&rsquo;s wins above .500. The Thunder went 64-18 last season, which is 23 wins better than 41-41. Their players&rsquo; totals add up to about 16 of those 23, because the regression holds back credit it can&rsquo;t pin on anyone.</p>
+<p>A player can still add a lot in a loss. DeMar DeRozan hit a jumper in Portland last December that put the Kings up by one with four seconds left in overtime. Their chance to win went from about 40 percent to 79 percent. Then Deni Avdija made two free throws for the Blazers, and the Kings lost 134 to 133. DeRozan added more than 60 percentage points that night. The Kings as a team still finished at minus 50.</p>
+<p>It also helps to look at totals per game. Shai Gilgeous-Alexander led the NBA last season at about +13, or 13 wins more than an average player, playoffs included. He played 83 games, so that&rsquo;s about 15 percentage points a game. It&rsquo;s like starting an even game with a 65 percent chance to win instead of 50. Anunoby was at about 3 a game in the regular season and 14 in the playoffs.</p>
+<p>WPA captures what happened and how much it mattered. It&rsquo;s not as good at saying what comes next, because the timing of a play says little about how good the player is. Anunoby&rsquo;s regular season the year before came out about a percentage point a game below average.</p>
+<p>It doesn&rsquo;t know the stakes, either. The same tip on a Tuesday in January would&rsquo;ve counted exactly as much.</p>
+<p>You can find WPA on <a href="https://hoop2vec.net/">hoop2vec</a>, my basketball ratings site, for the NBA, the WNBA, and men&rsquo;s and women&rsquo;s college. It&rsquo;s on <a href="https://hike2vec.com/">hike2vec</a> for the NFL. The NBA numbers go back to 2007-08. The best season so far, playoffs included, is LeBron James in 2008-09 at about +17. NFL totals run smaller because the season is shorter. The best there since 2013 is Patrick Mahomes in 2022, at about +3 in 20 games.</p>
+
+  </div>
+
+  
+  <footer class="post-footer">
+    
+    <ul class="tag-list" aria-label="Tags">
+      <li><a href="/tags/hoop2vec/">Hoop2vec</a></li><li><a href="/tags/hike2vec/">Hike2vec</a></li><li><a href="/tags/nba/">NBA</a></li><li><a href="/tags/nfl/">NFL</a></li>
+    </ul>
+    
+    <nav class="post-nav" aria-label="More posts">
+      
+      <a class="post-nav-next" href="/post/2026-11-30-github-pages/"><span>Older</span>Host a website for free with GitHub Pages</a>
+    </nav>
+  </footer>
+  
+</article>
+
+  </main>
+  <footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2017–2026 Michael W. Kearney</p>
+    <ul class="footer-links">
+      <li><a href="mailto:mike.wayne.kearney@gmail.com">Email</a></li>
+      <li><a href="https://github.com/mkearney" rel="me noopener">GitHub</a></li>
+      <li><a href="https://scholar.google.com/citations?user=j3EZl3MAAAAJ" rel="me noopener">Google Scholar</a></li>
+      <li><a href="https://bsky.app/profile/mikewk.com" rel="me noopener">Bluesky</a></li>
+      <li><a href="https://twitter.com/kearneymw" rel="me noopener">Twitter</a></li>
+      <li><a href="https://www.facebook.com/mike.wayne.kearney" rel="me noopener">Facebook</a></li>
+      <li><a href="https://www.linkedin.com/in/mikewk" rel="me noopener">LinkedIn</a></li>
+      <li><a href="/index.xml">RSS</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="/highlight/highlight.pack.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+
+
+
+<script src="/js/site.min.0c7d8fa0384f0e614d15318d35344de7537e482138ae1baf216c82964b40bfc0.js" integrity="sha256-DH2PoDhPDmFNFTGNNTRN51N&#43;SCE4rhuvIWyClktAv8A=" defer></script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "26865612da0046b9b90db7caa4f89018"}'></script>
+
+
+</body>
+</html>
