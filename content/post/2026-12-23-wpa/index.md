@@ -1,5 +1,5 @@
 ---
-title: "WPA: measuring players in wins"
+title: "WPA: how much players change their team’s chance to win"
 author: kearneymw
 date: 2026-12-23
 categories:
@@ -17,9 +17,9 @@ build:
 
 The Knicks were down by one with about four seconds left in Game 4 of last June's NBA Finals. Jalen Brunson's long three bounced off the front of the rim. OG Anunoby reached up with his right hand and tipped it in, and the Knicks beat the Spurs 107 to 106.
 
-The box score gave Anunoby two points and a rebound. I have a model that gives each team's chance to win after every play, based on the score, the clock, and who has the ball. Just before the tip, it had the Knicks at 9 percent. Just after, it had them at 92 percent. That's a gain of 83 percentage points, or 0.83 of a win.
+The box score gave Anunoby two points and a rebound. I have a model that gives each team's chance to win after every play, based on the score, the clock, and who has the ball. Just before the tip, it had the Knicks at 9 percent. Just after, it had them at 92 percent. That's a gain of 83 percentage points.
 
-Win probability added, or WPA, is a stat built out of those gains and losses. Almost every play moves a team's chance to win. WPA works out how much of that movement belongs to each player, then adds it up over a season.
+That chance to win is called win probability, and almost every play changes it. Win probability added, or WPA, works out how much of each change belongs to each player. Then it adds those pieces up over a season.
 
 ![Line chart of the Knicks' chance to win Game 4 of the 2026 NBA Finals. It starts at 50 percent, sinks to the low single digits in the second and third quarters, swings up and down in the last two minutes, and jumps from 9 to 92 percent on OG Anunoby's tip-in.](win-probability.png "The low point was 1.5 percent, when the Knicks were down 29 in the third quarter.")
 
@@ -37,11 +37,11 @@ The first is an even start. Every game is scored as if the two teams were 50-50 
 
 The second is credit for plays. The players named on a play get a set share of the change. Steals, blocks, and free throws count in full. Most other plays, like an unassisted basket or a turnover, count half. On an assisted basket, the shooter and the passer get a third each. I picked those shares by [testing](https://github.com/mkearney/hoop2vec/blob/main/research/wpa.md) how well different sets predicted games I'd held back.
 
-So Anunoby got half of that 0.83 for the tip, or about 0.41 wins. Nine seconds earlier he'd blocked a De'Aaron Fox layup, and that was worth another 0.15.
+So Anunoby got half of those 83 percentage points for the tip, or about 41. Nine seconds earlier he'd blocked a De'Aaron Fox layup, and that was worth another 15.
 
 The third is opponents. It's easier to score on a bad team, so the credit gets adjusted for who each player faced. That barely matters in the NBA. It matters a lot in college, where schedules are all over the place.
 
-The fourth is everything without a name on it. A good screen never makes the box score, and neither does a drive that pulls in two defenders. They move the odds anyway.
+The fourth is everything without a name on it. A good screen never makes the box score, and neither does a drive that pulls in two defenders. They change the chance to win anyway.
 
 So WPA looks at every stretch where the same ten players were on the floor and how much the win probability changed. Then it runs a regression, which is a way to untangle things that happen at the same time. Each player starts with the credit from their own plays. The regression moves them up or down from there, based on what their lineups did and who else was out there.
 
@@ -51,11 +51,13 @@ The NFL version follows the same plan with [different shares](https://github.com
 
 ## What the number means
 
-Zero is an average player. (In the NFL, it's an average player at the same position.) A WPA of +1.00 means a player added one more win than an average player would have in the same minutes.
+Zero is an average player. (In the NFL, it's an average player at the same position.) A season total of +1.00 is 100 percentage points of win probability. That's on top of what an average player would've added in the same minutes.
 
-Shai Gilgeous-Alexander led the NBA last season at about +13, playoffs included. Anunoby added a little over 2 wins in the regular season and 2.4 more in the playoffs. More than half of that came from the fourth step.
+Adding win probability isn't quite the same as adding wins. DeMar DeRozan hit a jumper in Portland last December that put the Kings up by one with four seconds left in overtime. Their chance to win went from about 40 percent to 79 percent. Then Deni Avdija made two free throws for the Blazers, and the Kings lost 134 to 133. DeRozan added more than 60 percentage points that night, and the Kings didn't add a win.
 
-WPA captures what happened and how much it mattered. It's not as good at saying what comes next, because the timing of a play says little about how good the player is. Half a season of close games can move a total by a win. Anunoby's regular season the year before came out almost a win below average.
+Season totals are easier to read per game. Shai Gilgeous-Alexander led the NBA last season at about +13, playoffs included. He played 83 games, so that's 15 or 16 percentage points a game. It's like starting an even game with a 65 percent chance to win instead of 50. Anunoby was at about 3 a game in the regular season and 14 in the playoffs.
+
+WPA captures what happened and how much it mattered. It's not as good at saying what comes next, because the timing of a play says little about how good the player is. Anunoby's regular season the year before came out about a percentage point a game below average.
 
 It doesn't know the stakes, either. The same tip on a Tuesday in January would've counted exactly as much.
 
