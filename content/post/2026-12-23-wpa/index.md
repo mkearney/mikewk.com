@@ -29,7 +29,7 @@ I didn't invent WPA. Two brothers, Eldon and Harlan Mills, used the idea in [a 1
 
 I got into WPA after seeing charts on Twitter that added up win probability by coach. I thought my version was new until I found [ESPN's](https://espnanalytics.com/nba-wpa_net). It looks like theirs came first.
 
-Mine combines the plays a player makes with what happens the rest of the time they're on the floor. Then it takes their teammates out of it.
+The two agree on eight of the top 10 players so far this season, and Victor Wembanyama leads both. ESPN splits each player's total into offense and defense. Mine is one number. It combines the plays a player makes with what happens the rest of the time they're on the floor. Then it takes their teammates out of it.
 
 ## How it's calculated
 
