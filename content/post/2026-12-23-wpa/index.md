@@ -25,9 +25,11 @@ That chance to win is called win probability, and almost every play changes it. 
 
 Timing is what sets it apart from most stats. Big moments in close games count the most, good plays and mistakes alike. Anunoby also dunked in the third quarter, with the Knicks down 27. That moved their chance to win by less than a tenth of a percentage point. The box score counts both baskets as two points.
 
-The basic idea isn't mine. Two brothers, Eldon and Harlan Mills, used it in [a 1970 book](https://sabr.org/journal/article/player-win-averages-1946-2015) to score every at-bat of the previous baseball season. People have since done it for [football](https://www.advancedfootballanalytics.com/2010/01/win-probability-added-wpa-explained.html), for [basketball plays](https://www.inpredictable.com/2014/01/nba-player-win-probability-added.html), and for [basketball lineups](https://arxiv.org/abs/1604.03186). The NBA has [its own version](https://www.nba.com/news/leverage-stat-explainer), too.
+I didn't invent WPA. Two brothers, Eldon and Harlan Mills, used the idea in [a 1970 book](https://sabr.org/journal/article/player-win-averages-1946-2015) to score every at-bat of the previous baseball season. People have since done it for [football](https://www.advancedfootballanalytics.com/2010/01/win-probability-added-wpa-explained.html), for [basketball plays](https://www.inpredictable.com/2014/01/nba-player-win-probability-added.html), and for [basketball lineups](https://arxiv.org/abs/1604.03186). The NBA has [its own version](https://www.nba.com/news/leverage-stat-explainer), too.
 
-As far as I know, though, I invented this version. It combines the plays a player makes with what happens the rest of the time they're on the floor. Then it takes their teammates out of it.
+I got into WPA after seeing charts on Twitter that added up win probability by coach. I thought my version was new until I found [ESPN's](https://espnanalytics.com/nba-wpa_net). It looks like theirs came first.
+
+Mine combines the plays a player makes with what happens the rest of the time they're on the floor. Then it takes their teammates out of it.
 
 ## How it's calculated
 
